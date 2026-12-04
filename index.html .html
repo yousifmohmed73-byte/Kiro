@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALASTORA | الأسطورة</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:Tahoma,Arial;
+background:#fbfaf7;
+color:#302a20;
+}
+
+header{
+padding:22px;
+text-align:center;
+background:#fff;
+border-bottom:1px solid #d7b968;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#a77c26;
+letter-spacing:3px;
+}
+
+header p{
+margin-top:8px;
+color:#89734a;
+font-size:13px;
+}
+
+.hero{
+padding:65px 20px;
+text-align:center;
+background:linear-gradient(140deg,#fff,#f1e4c4);
+position:relative;
+overflow:hidden;
+}
+
+.crown{
+font-size:45px;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:29px;
+color:#98701d;
+margin-bottom:18px;
+}
+
+.hero p{
+font-size:15px;
+line-height:2.1;
+color:#685b42;
+max-width:500px;
+margin:auto;
+}
+
+.hero button{
+margin-top:25px;
+background:#a77d2a;
+color:white;
+padding:14px 30px;
+border:0;
+border-radius:30px;
+font-weight:bold;
+}
+
+.container{
+max-width:850px;
+margin:auto;
+padding:25px 16px;
+}
+
+.section-title{
+text-align:center;
+margin:30px 0 22px;
+color:#96701e;
+font-size:23px;
+}
+
+.section-sub{
+text-align:center;
+font-size:13px;
+color:#887d68;
+margin-top:-12px;
+margin-bottom:25px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px;
+}
+
+.card{
+background:white;
+border:1px solid #e6d5aa;
+border-radius:18px;
+padding:23px 10px;
+text-align:center;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 5px 17px #00000008;
+}
+
+.card:hover,.card.active{
+border:2px solid #b38a37;
+transform:translateY(-4px);
+background:#fffdf8;
+}
+
+.icon{
+font-size:34px;
+margin-bottom:12px;
+}
+
+.card h3{
+font-size:16px;
+color:#88651f;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:12px;
+color:#887c67;
+margin-bottom:15px;
+}
+
+.price{
+background:#f7efd9;
+color:#8d681f;
+border-radius:20px;
+padding:8px 16px;
+font-weight:bold;
+font-size:14px;
+display:inline-block;
+}
+
+.order{
+background:white;
+border:1px solid #dfca97;
+border-radius:22px;
+padding:25px 18px;
+margin-top:35px;
+box-shadow:0 8px 25px #0000000a;
+}
+
+.order h2{
+text-align:center;
+color:#98701d;
+margin-bottom:10px;
+}
+
+.description{
+text-align:center;
+color:#95866b;
+font-size:13px;
+margin-bottom:22px;
+line-height:1.8;
+}
+
+.selected{
+background:#faf5e9;
+border-radius:13px;
+padding:17px;
+text-align:center;
+line-height:2;
+color:#86621e;
+margin-bottom:22px;
+}
+
+label{
+display:block;
+margin:16px 0 8px;
+font-size:14px;
+font-weight:bold;
+color:#715b30;
+}
+
+input{
+width:100%;
+padding:15px;
+border:1px solid #dfcca0;
+border-radius:11px;
+background:#fffefa;
+font-size:15px;
+outline:none;
+}
+
+input:focus{
+border-color:#ae832e;
+box-shadow:0 0 7px #b38a3733;
+}
+
+.submit{
+width:100%;
+margin-top:25px;
+padding:16px;
+border:0;
+border-radius:12px;
+background:linear-gradient(120deg,#d9b85e,#98701d);
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.submit:active{
+transform:scale(.98);
+}
+
+.notice{
+font-size:11px;
+color:#998b72;
+margin-top:13px;
+line-height:1.8;
+}
+
+footer{
+margin-top:40px;
+background:#f0e6d0;
+text-align:center;
+padding:30px 15px;
+color:#80601f;
+line-height:2;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.hero,.card,.order{
+animation:fade .8s ease;
+}
+
+@media(max-width:400px){
+.hero h1{font-size:24px}
+.card h3{font-size:14px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">♛ ALASTORA ♛</div>
+<p>منصة الأسطورة للخدمات التعليمية</p>
+</header>
+
+<section class="hero">
+<div class="crown">👑</div>
+
+<h1>مرحباً بك في عالم الأسطورة</h1>
+
+<p>
+أهلاً بك في منصة الأسطورة التعليمية،
+وجهتك للحصول على خدمات منصة كيرو
+بكل سهولة وتنظيم.
+<br>
+اختر مرحلتك التعليمية، وحدد المادة،
+وقدم طلبك في خطوات بسيطة.
+</p>
+
+<button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+اكتشف الخدمات ✨
+</button>
+</section>
+
+<main class="container">
+
+<h2 class="section-title" id="services">
+المراحل والخدمات التعليمية
+</h2>
+
+<p class="section-sub">
+اختر القسم المناسب لك لمعرفة التفاصيل والأسعار
+</p>
+
+<div class="cards">
+
+<div class="card" onclick="choose(this,'جافا - أولى ثانوي',60)">
+<div class="icon">🎓</div>
+<h3>الصف الأول الثانوي</h3>
+<p>مادة جافا</p>
+<span class="price">60 جنيه</span>
+</div>
+
+<div class="card" onclick="choose(this,'جافا - ثانية ثانوي',60)">
+<div class="icon">📚</div>
+<h3>الصف الثاني الثانوي</h3>
+<p>مادة جافا</p>
+<span class="price">60 جنيه</span>
+</div>
+
+<div class="card" onclick="choose(this,'الثقافة الإسلامية',30)">
+<div class="icon">🌙</div>
+<h3>الثقافة الإسلامية</h3>
+<p>قسم الثقافة الإسلامية</p>
+<span class="price">30 جنيه</span>
+</div>
+
+<div class="card" onclick="choose(this,'بايثون',50)">
+<div class="icon">💻</div>
+<h3>بايثون</h3>
+<p>قسم البرمجة</p>
+<span class="price">50 جنيه</span>
+</div>
+
+</div>
+
+<section class="order" id="order">
+
+<h2>👑 تقديم طلبك الآن</h2>
+
+<p class="description">
+املأ بيانات الطلب واختر الخدمة التي تريدها
+وسيتم تحويلك إلى واتساب لتأكيد الطلب.
+</p>
+
+<div class="selected" id="selected">
+لم يتم اختيار أي مادة بعد
+<br>
+اختر المادة من الأقسام بالأعلى
+</div>
+
+<label>الاسم بالكامل</label>
+<input id="studentName" placeholder="اكتب اسمك بالكامل">
+
+<label>الأيدي الخاص بك</label>
+<input id="studentId" placeholder="اكتب الأيدي هنا">
+
+<label>مفتاح الطلب</label>
+<input id="orderKey" placeholder="اكتب مفتاح الطلب إن وجد">
+
+<p class="notice">
+مفتاح الطلب هو رمز خاص بالطلب وليس كلمة مرور حسابك أو رمز استعادة الحساب. لا ترسل كلمات مرورك أو رموز التحقق.
+</p>
+
+<button class="submit" onclick="sendOrder()">
+📩 تقديم الطلب عبر واتساب
+</button>
+
+</section>
+</main>
+
+<footer>
+<h2>♛ ALASTORA ♛</h2>
+<p>الأسطورة.. لأن التميز ليس اختياراً بل أسلوباً</p>
+<p>خدمات تعليمية في مكان واحد</p>
+<p>© جميع الحقوق محفوظة 2026</p>
+</footer>
+
+<script>
+let selectedName="";
+let selectedPrice=0;
+
+function choose(element,name,price){
+
+selectedName=name;
+selectedPrice=price;
+
+document.querySelectorAll('.card').forEach(card=>{
+card.classList.remove('active');
+});
+
+element.classList.add('active');
+
+document.getElementById('selected').innerHTML=
+"المادة المختارة: <b>"+name+
+"</b><br>السعر: <b>"+price+" جنيه</b>";
+
+document.getElementById('order').scrollIntoView({
+behavior:'smooth'
+});
+}
+
+function sendOrder(){
+
+let name=document.getElementById('studentName').value.trim();
+let id=document.getElementById('studentId').value.trim();
+let key=document.getElementById('orderKey').value.trim();
+
+if(!selectedName){
+alert('اختر المادة أولاً');
+return;
+}
+
+if(!name||!id){
+alert('اكتب الاسم والأيدي أولاً');
+return;
+}
+
+let message=
+"👑 طلب جديد - ALASTORA\n\n"+
+"👤 الاسم: "+name+"\n"+
+"🆔 الأيدي: "+id+"\n"+
+"📚 المادة: "+selectedName+"\n"+
+"💰 السعر: "+selectedPrice+" جنيه\n"+
+"🔑 مفتاح الطلب: "+(key||"غير موجود")+"\n\n"+
+"يرجى تأكيد الطلب.";
+
+let url="https://wa.me/201035649512?text="+
+encodeURIComponent(message);
+
+window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
